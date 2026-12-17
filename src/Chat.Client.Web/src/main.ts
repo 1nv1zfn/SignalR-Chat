@@ -12,10 +12,10 @@ function add(message: string) {
 }
 
 chat.on("Receive", (name: string, message: string) => add(name + ": " + message));
-chat.on("ReceiveSystem", (message: string) => add("���⥬�: " + message));
+chat.on("ReceiveSystem", (message: string) => add("Система: " + message));
 chat.onreconnecting(() => send.disabled = true);
 chat.onreconnected(() => send.disabled = false);
-chat.onclose(() => add("�⪫�祭�"));
+chat.onclose(() => add("Отключено"));
 
 document.querySelector("form")!.onsubmit = async event => {
   event.preventDefault();
@@ -23,4 +23,4 @@ document.querySelector("form")!.onsubmit = async event => {
   text.value = "";
 };
 
-chat.start().then(() => send.disabled = false).catch(() => add("��ࢥ� ������㯥�"));
+chat.start().then(() => send.disabled = false).catch(() => add("Сервер недоступен"));

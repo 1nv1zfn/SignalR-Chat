@@ -3,7 +3,7 @@ var solution = "SignalR-Chat.sln";
 void Npm(string command)
 {
     if (StartProcess("cmd.exe", "/c npm --prefix src/Chat.Client.Web " + command) != 0)
-        throw new Exception("�訡�� npm");
+        throw new Exception("Ошибка npm");
 }
 
 Task("Clean").Does(() => CleanDirectory("artifacts"));

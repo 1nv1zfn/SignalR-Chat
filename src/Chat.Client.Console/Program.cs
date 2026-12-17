@@ -5,12 +5,12 @@ await using var chat = new HubConnectionBuilder()
     .Build();
 
 chat.On<string, string>("Receive", (name, text) => Console.WriteLine($"{name}: {text}"));
-chat.On<string>("ReceiveSystem", text => Console.WriteLine($"���⥬�: {text}"));
+chat.On<string>("ReceiveSystem", text => Console.WriteLine($"Система: {text}"));
 await chat.StartAsync();
 
-Console.Write("���: ");
+Console.Write("Имя: ");
 var name = Console.ReadLine();
-Console.WriteLine("������ ᮮ�饭��, /join ������, /room ������ ⥪�� ��� exit");
+Console.WriteLine("Введите сообщение, /join комната, /room комната текст или exit");
 
 while (Console.ReadLine() is string line && line != "exit")
 {

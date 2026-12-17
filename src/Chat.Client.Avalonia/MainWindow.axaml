@@ -2,11 +2,11 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         x:Class="Chat.MainWindow" Title="SignalR Chat" Width="520" Height="400">
   <Grid Margin="16" RowDefinitions="Auto,*,Auto" RowSpacing="10">
-    <TextBlock x:Name="Status" Text="������祭��:"/>
+    <TextBlock x:Name="Status" Text="Подключение…"/>
     <ListBox Grid.Row="1" x:Name="Messages"/>
     <Grid Grid.Row="2" ColumnDefinitions="*,Auto" ColumnSpacing="8">
-      <TextBox x:Name="Input" Watermark="����饭��"/>
-      <Button Grid.Column="1" x:Name="Send" Content="��ࠢ���" Click="SendClick" IsEnabled="False"/>
+      <TextBox x:Name="Input" Watermark="Сообщение"/>
+      <Button Grid.Column="1" x:Name="Send" Content="Отправить" Click="SendClick" IsEnabled="False"/>
     </Grid>
   </Grid>
 </Window>

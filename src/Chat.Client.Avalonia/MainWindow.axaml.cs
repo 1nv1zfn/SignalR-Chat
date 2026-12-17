@@ -23,12 +23,12 @@ public partial class MainWindow : Window
     {
         base.OnOpened(e);
         chat.On<string, string>("Receive", (name, text) => Add($"{name}: {text}"));
-        chat.On<string>("ReceiveSystem", text => Add($"���⥬�: {text}"));
+        chat.On<string>("ReceiveSystem", text => Add($"Система: {text}"));
         chat.Closed += error =>
         {
             Dispatcher.UIThread.Post(() =>
             {
-                Status.Text = "�⪫�祭�";
+                Status.Text = "Отключено";
                 Send.IsEnabled = false;
             });
             return Task.CompletedTask;
@@ -37,12 +37,12 @@ public partial class MainWindow : Window
         try
         {
             await chat.StartAsync();
-            Status.Text = "������祭�";
+            Status.Text = "Подключено";
             Send.IsEnabled = true;
         }
         catch (HttpRequestException)
         {
-            Status.Text = "��ࢥ� ������㯥�";
+            Status.Text = "Сервер недоступен";
         }
     }
 
