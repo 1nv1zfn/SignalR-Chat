@@ -1,0 +1,20 @@
+# .NET and IDE
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+TestResults/
+artifacts/
+
+# Web build output and dependencies
+node_modules/
+dist/
+coverage/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+*.pfx
+*.pem
