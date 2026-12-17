@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>SignalR Chat</title>
+  <style>
+    body { max-width: 600px; margin: 40px auto; font: 16px system-ui }
+    ul { padding: 0; list-style: none; overflow-wrap: anywhere }
+    form { display: grid; grid-template-columns: 1fr 2fr auto; gap: 8px }
+    input, button { min-width: 0; padding: 8px; font: inherit }
+  </style>
+</head>
+<body>
+  <h1>��騩 ��</h1>
+  <ul id="messages"></ul>
+  <form>
+    <input id="user" placeholder="���" required>
+    <input id="text" placeholder="����饭��" required>
+    <button disabled>��ࠢ���</button>
+  </form>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
